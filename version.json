@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "build": 39,
+  "linux": ["https://github.com/DorodTech/Umbrix-Client/releases/download/v1.0.0/umbrix-1.0.0-linux-x64.tar.gz"],
+  "linux-appimage": ["https://github.com/DorodTech/Umbrix-Client/releases/download/v1.0.0/Umbrix-1.0.0-x86_64.AppImage"]
+}
